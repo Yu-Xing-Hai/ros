@@ -1,0 +1,13 @@
+[0.035s] Invoking command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp -- -j4 -l4
+[0.126s] [35m[1mConsolidate compiler generated dependencies of target service_client_01[0m
+[0.162s] [ 25%] [32mBuilding CXX object CMakeFiles/service_client_01.dir/src/service_client_01.cpp.o[0m
+[0.163s] [ 75%] Built target service_server_01
+[3.131s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_client_01.cpp:[m[K In member function ‘[01m[Kvoid ServiceClient01::send_request(int, int)[m[K’:
+[3.132s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_client_01.cpp:29:64:[m[K [01;31m[Kerror: [m[K‘[01m[Ksecond[m[K’ is not a member of ‘[01m[Kstd::chrono[m[K’; did you mean ‘[01m[Kseconds[m[K’?
+[3.132s]    29 |         while(!add_ints_client_->wait_for_service(std::chrono::[01;31m[Ksecond[m[K(1))) {  //wait_for_service: true--launching; false--not launching
+[3.137s]       |                                                                [01;31m[K^~~~~~[m[K
+[3.143s]       |                                                                [32m[Kseconds[m[K
+[4.429s] gmake[2]: *** [CMakeFiles/service_client_01.dir/build.make:76：CMakeFiles/service_client_01.dir/src/service_client_01.cpp.o] 错误 1
+[4.430s] gmake[1]: *** [CMakeFiles/Makefile2:139：CMakeFiles/service_client_01.dir/all] 错误 2
+[4.430s] gmake: *** [Makefile:146：all] 错误 2
+[4.440s] Invoked command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp -- -j4 -l4

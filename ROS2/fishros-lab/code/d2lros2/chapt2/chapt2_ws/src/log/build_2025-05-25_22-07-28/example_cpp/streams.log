@@ -1,0 +1,53 @@
+[0.021s] Invoking command in '/home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_cpp': CMAKE_PREFIX_PATH=/home/ros2/ros2/d2lros2/chapt2_ws/install/example_py:/opt/ros/humble /usr/bin/cmake /home/ros2/ros2/d2lros2/chapt2_ws/src/example_cpp -DCMAKE_INSTALL_PREFIX=/home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_cpp
+[0.660s] -- The C compiler identification is GNU 11.4.0
+[0.996s] -- The CXX compiler identification is GNU 11.4.0
+[1.021s] -- Detecting C compiler ABI info
+[1.186s] -- Detecting C compiler ABI info - done
+[1.194s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.196s] -- Detecting C compile features
+[1.197s] -- Detecting C compile features - done
+[1.206s] -- Detecting CXX compiler ABI info
+[1.364s] -- Detecting CXX compiler ABI info - done
+[1.379s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.379s] -- Detecting CXX compile features
+[1.379s] -- Detecting CXX compile features - done
+[1.414s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.709s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.929s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[2.062s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.077s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.110s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.153s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.200s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.315s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.324s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.546s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.572s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.625s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.650s] -- Looking for pthread.h
+[2.828s] -- Looking for pthread.h - found
+[2.828s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.931s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.932s] -- Found Threads: TRUE  
+[3.086s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.189s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.189s] -- Configured cppcheck include dirs: 
+[3.189s] -- Configured cppcheck exclude dirs and/or files: 
+[3.191s] -- Added test 'lint_cmake' to check CMake code style
+[3.194s] -- Added test 'uncrustify' to check C / C++ code style
+[3.194s] -- Configured uncrustify additional arguments: 
+[3.195s] -- Added test 'xmllint' to check XML markup files
+[3.200s] -- Configuring done
+[3.211s] -- Generating done
+[3.224s] -- Build files have been written to: /home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_cpp
+[3.230s] Invoked command in '/home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_cpp' returned '0': CMAKE_PREFIX_PATH=/home/ros2/ros2/d2lros2/chapt2_ws/install/example_py:/opt/ros/humble /usr/bin/cmake /home/ros2/ros2/d2lros2/chapt2_ws/src/example_cpp -DCMAKE_INSTALL_PREFIX=/home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_cpp
+[3.230s] Invoking command in '/home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_cpp': CMAKE_PREFIX_PATH=/home/ros2/ros2/d2lros2/chapt2_ws/install/example_py:/opt/ros/humble /usr/bin/cmake --build /home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_cpp -- -j4 -l4
+[3.321s] [ 50%] [32mBuilding CXX object CMakeFiles/node_03.dir/src/node_03.cpp.o[0m
+[18.966s] [01m[K/home/ros2/ros2/d2lros2/chapt2_ws/src/example_cpp/src/node_03.cpp:8:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ after class definition
+[18.967s]     8 | }
+[18.967s]       |  [01;31m[K^[m[K
+[18.967s]       |  [32m[K;[m[K
+[21.320s] gmake[2]: *** [CMakeFiles/node_03.dir/build.make:76：CMakeFiles/node_03.dir/src/node_03.cpp.o] 错误 1
+[21.321s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/node_03.dir/all] 错误 2
+[21.322s] gmake: *** [Makefile:146：all] 错误 2
+[21.332s] Invoked command in '/home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_cpp' returned '2': CMAKE_PREFIX_PATH=/home/ros2/ros2/d2lros2/chapt2_ws/install/example_py:/opt/ros/humble /usr/bin/cmake --build /home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_cpp -- -j4 -l4

@@ -1,0 +1,115 @@
+# Purpose
+- Being acquainted with the workspace of ROS and the management of function-packages
+- Being acquainted with the based method of getting the message from keyboard, publishing the command and controling experiment platform
+- Improve the understanding of controling real-time experiment and the skill of coding
+- Environment
+	- Ubuntu20.04 + ROS Noetic
+# Principle
+- 键盘输入原理
+	- 总述
+		- 通过监听按下的按键，实现对实验平台的实时控制
+	- 按键捕获
+		- 使用Python的select和termios模块监听按键事件
+		- 按键事件类型
+			- 按下
+				- 产生控制信号
+			- 释放
+				- 触发停止信号
+	- 按键映射
+		- w 和 s 分别用于前进和后退
+		- a 和 d 用于原地左转和右转
+	- 实时性要求
+		- 程序以高频率轮询按键输入，保证操作和小车运动之间的延迟尽可以低，提升交互体验
+- 信号处理原理
+	- 总述
+		- 键盘输入信号经过程序处理后被映射为实验平台可执行的速度指令
+	- 速度分解
+		- 小车的运动由线速度（Vₓ, Vᵧ）和角速度ω决定：
+		- Vₓ：沿小车前后方向的速度（前进、后退）。 
+		- Vᵧ：沿小车左右方向的速度（横向移动）。
+		- ω：绕小车垂直轴的旋转速度（原地转弯）
+	- 指令生成
+		- 按下特定按键时，程序将速度值赋给 Twist 消息中的对应字段： 
+		- Twist.linear.x 对应 Vₓ
+		- Twist.linear.y 对应 Vᵧ 
+		- Twist.angular.z 对应 ω 
+		- 按键松开时，将速度清零，确保小车停止
+	- 信号发布
+		- ROS 节点通过发布器将 Twist 消息发布到控制话题 controller/cmd_vel，小车的底层控制系统订阅该话题以执行运动指令
+- 麦克纳姆轮运动学原理
+	- 麦轮依靠各自机轮的方向和速度，这些力的最终合成在任何要求的方向上产生一个合力矢量从而保证了这个平台在最终的合力矢量的方向上能自由地移动，而不改变机轮自身的方向
+- ROS通信机制
+	- ROS节点
+		- 初始化一个ROS节点(teleop)，作为键盘控制的核心
+	- 话题发布与订阅
+		- 使用发布器向控制话题 controller/cmd_vel 发布运动指令
+		- 小车的底盘控制器作为订阅者，接收该话题的消息并驱动电机运动
+	- 实时性与可靠性
+		- ROS使用**队列机制**保证消息传递的实时性
+		- 即使消息产生高频也不会丢失关键控制信息
+- 程序设计与控制逻辑
+	- 初始化与输入监听
+		- 程序启动时初始化 ROS 节点并监听键盘输入。
+		- 按键事件通过 getKey() 函数实时捕获
+	- 控制指令生成
+		- 根据按键状态，计算 Twist 消息中的速度值
+	- 发布控制信号
+		- 用发布器发送控制消息，驱动小车完成对应动作
+	- 安全机制
+		- 按键松开时，自动将速度设为零，确保小车停止。
+		- **提供紧急退出按键（如 Ctrl+C），以中止程序并停止小车运动**
+- 信号到动作的完整流程
+	- 输入：键盘捕获按键
+	- 处理：程序将按键映射为速度指令
+	- 发布：ROS节点将指令发布到话题
+	- 执行：底盘控制器订阅并解析消息，驱动麦克纳姆轮电机，实现小车的相应动作
+# Experiment steps
+- step one
+	- 暂停app自启动服务【本实验平台特有】
+- step two
+	- 启动主节点
+		- `roscore`
+		- 注意：ROS master为ROS 1特有，由于其过于重要且各节点交互过于依赖主节点，因此ROS 2消去了ROS master的概念，利用DDS间互相发现的机制完成了节点通信
+- step three
+	- 刷新环境变量：`source ~/experiment_ws/devel/setup.zsh`
+- step four【**可自定义，使用C++实现一个自定义的速度控制**】
+	- 启动小车控制程序：`rosrun driver robot_controller_node.py`
+	- 输入指令，运行线速度和角速度的订阅程序
+- step five
+	- 新建CTL，刷新环境变量
+- step six
+	- 启动键盘控制程序：`rosrun control teleop_key_control.py`
+	- 输入指令，运行键盘控制节点
+	- 其中按键 w 和 s 对应前进和后退，按键 a 和 d 对应原地左右转弯。按下按键 a 或 d 松开后小车停止
+- step seven
+	- 在命令行终端内按下 Ctrl + C 组合键，停止程序运行
+# Problems
+- 问题一【待解决】
+	- 问题描述
+		- 执行第七步" Ctrl + C "后，发现小车无法停止
+	- 问题分析
+		- 原因一
+			- 代码中的直线运动逻辑错误，当没有按按键时，小车保持前向速度并未清零
+		- 原因二
+			- 执行" Ctrl + C "后，终端被关闭了，导致节点信息丢失
+	- 问题解决
+		- 解决一
+			- 修正代码，当没有按按键时，小车前向速度清零
+		- 解决二
+			- **待解决**
+- 问题二
+	- 问题描述
+		- 在control中添加自定义节点并重新编译整个功能包后，发现deiver节点无法接收到teleop节点发布的message
+	- 问题分析
+		- 检查代码后发现，有三处书写错误
+		- 第一处
+			- `rlist, _, _ = select.select([sys.stdin], [], []. timeout)`
+				- `[]. timeout`写错了，应该是`[], timeout`
+				- 正确代码：`rlist, _, _ = select.select([sys.stdin], [], [], timeout)`
+		- 第二处
+			- `termios.tcsetattr(sys.stdin, termios.TCSANDRAIN, old_term)`
+				- `termios.TCSANDRAIN`写错了，应该是`termios.TCSADRAIN`
+				- 正确代码：`termios.tcsetattr(sys.stdin, termios.TCSADRAIN, old_term)`
+		- 第三处
+			- `messagePublisher.publish(Twist)`
+				- `publish(Twist)`写错了，应该是`publish(twist)`，即应该发送实例化的twist，而非Twist模板类

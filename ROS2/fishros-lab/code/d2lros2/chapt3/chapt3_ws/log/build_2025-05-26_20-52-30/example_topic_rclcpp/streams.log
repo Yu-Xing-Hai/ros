@@ -1,0 +1,28 @@
+[0.022s] Invoking command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py:/opt/ros/humble /usr/bin/cmake --build /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp -- -j4 -l4
+[0.117s] [35m[1mConsolidate compiler generated dependencies of target topic_subscribe_01[0m
+[0.140s] [ 25%] [32mBuilding CXX object CMakeFiles/topic_subscribe_01.dir/src/topic_subscribe_01.cpp.o[0m
+[0.154s] [ 75%] Built target topic_publisher_01
+[8.822s] [100%] [32m[1mLinking CXX executable topic_subscribe_01[0m
+[9.188s] [100%] Built target topic_subscribe_01
+[9.220s] Invoked command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py:/opt/ros/humble /usr/bin/cmake --build /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp -- -j4 -l4
+[9.236s] Invoking command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py:/opt/ros/humble /usr/bin/cmake --install /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp
+[9.245s] -- Install configuration: ""
+[9.245s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/ament_index/resource_index/package_run_dependencies/example_topic_rclcpp
+[9.245s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/ament_index/resource_index/parent_prefix_path/example_topic_rclcpp
+[9.245s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/environment/ament_prefix_path.sh
+[9.245s] -- Installing: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/environment/ament_prefix_path.dsv
+[9.245s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/environment/path.sh
+[9.245s] -- Installing: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/environment/path.dsv
+[9.246s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/local_setup.bash
+[9.246s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/local_setup.sh
+[9.246s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/local_setup.zsh
+[9.246s] -- Installing: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/local_setup.dsv
+[9.246s] -- Installing: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/package.dsv
+[9.246s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/ament_index/resource_index/packages/example_topic_rclcpp
+[9.246s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/cmake/example_topic_rclcppConfig.cmake
+[9.246s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/cmake/example_topic_rclcppConfig-version.cmake
+[9.246s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/package.xml
+[9.246s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/lib/example_topic_rclcpp/topic_publisher_01
+[9.246s] -- Installing: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/lib/example_topic_rclcpp/topic_subscribe_01
+[9.250s] -- Set runtime path of "/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/lib/example_topic_rclcpp/topic_subscribe_01" to ""
+[9.255s] Invoked command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py:/opt/ros/humble /usr/bin/cmake --install /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp

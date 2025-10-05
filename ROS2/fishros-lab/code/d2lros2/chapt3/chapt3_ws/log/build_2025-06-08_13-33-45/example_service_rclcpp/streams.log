@@ -1,0 +1,126 @@
+[0.046s] Invoking command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp -DCMAKE_INSTALL_PREFIX=/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp
+[0.521s] -- The C compiler identification is GNU 11.4.0
+[0.779s] -- The CXX compiler identification is GNU 11.4.0
+[0.803s] -- Detecting C compiler ABI info
+[0.917s] -- Detecting C compiler ABI info - done
+[0.925s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.927s] -- Detecting C compile features
+[0.929s] -- Detecting C compile features - done
+[0.934s] -- Detecting CXX compiler ABI info
+[1.078s] -- Detecting CXX compiler ABI info - done
+[1.078s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.078s] -- Detecting CXX compile features
+[1.078s] -- Detecting CXX compile features - done
+[1.110s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.277s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.473s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[1.599s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.610s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.632s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.677s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.721s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.833s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.841s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.034s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.062s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.107s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.127s] -- Looking for pthread.h
+[2.313s] -- Looking for pthread.h - found
+[2.313s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.428s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.428s] -- Found Threads: TRUE  
+[2.561s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.657s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.657s] -- Configured cppcheck include dirs: 
+[2.657s] -- Configured cppcheck exclude dirs and/or files: 
+[2.659s] -- Added test 'lint_cmake' to check CMake code style
+[2.661s] -- Added test 'uncrustify' to check C / C++ code style
+[2.662s] -- Configured uncrustify additional arguments: 
+[2.663s] -- Added test 'xmllint' to check XML markup files
+[2.668s] -- Configuring done
+[2.684s] -- Generating done
+[2.694s] -- Build files have been written to: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp
+[2.711s] Invoked command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp -DCMAKE_INSTALL_PREFIX=/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp
+[2.712s] Invoking command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp -- -j4 -l4
+[2.772s] [ 50%] [32mBuilding CXX object CMakeFiles/service_client_01.dir/src/service_client_01.cpp.o[0m
+[2.772s] [ 50%] [32mBuilding CXX object CMakeFiles/service_server_01.dir/src/service_server_01.cpp.o[0m
+[10.799s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_server_01.cpp:3:38:[m[K [01;31m[Kerror: [m[Kexpected class-name before ‘[01m[K:[m[K’ token
+[10.800s]     3 | class ServiceServer01 : public rclcpp[01;31m[K:[m[KNode {
+[10.801s]       |                                      [01;31m[K^[m[K
+[10.802s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_server_01.cpp:3:38:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K:[m[K’ token
+[10.803s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_server_01.cpp:3:38:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K:[m[K’ token
+[10.806s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_server_01.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[10.807s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_server_01.cpp:18:17:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kspin(std::shared_ptr<ServiceServer01>&)[m[K’
+[10.808s]    18 |     [01;31m[Krclcpp::spin(node)[m[K;
+[10.809s]       |     [01;31m[K~~~~~~~~~~~~^~~~~~[m[K
+[10.809s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[10.809s]                  from [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_server_01.cpp:1[m[K:
+[10.809s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:45:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid rclcpp::spin(rclcpp::node_interfaces::NodeBaseInterface::SharedPtr)[m[K’
+[10.810s]    45 | [01;36m[Kspin[m[K(rclcpp::node_interfaces::NodeBaseInterface::SharedPtr node_ptr);
+[10.810s]       | [01;36m[K^~~~[m[K
+[10.810s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:45:60:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kshared_ptr<[01;32m[KServiceServer01[m[K>[m[K’ to ‘[01m[Kshared_ptr<[01;32m[Krclcpp::node_interfaces::NodeBaseInterface[m[K>[m[K’
+[10.810s]    45 | spin([01;36m[Krclcpp::node_interfaces::NodeBaseInterface::SharedPtr node_ptr[m[K);
+[10.810s]       |      [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[10.810s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:49:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid rclcpp::spin(rclcpp::Node::SharedPtr)[m[K’
+[10.810s]    49 | [01;36m[Kspin[m[K(rclcpp::Node::SharedPtr node_ptr);
+[10.810s]       | [01;36m[K^~~~[m[K
+[10.810s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:49:30:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kshared_ptr<[01;32m[KServiceServer01[m[K>[m[K’ to ‘[01m[Kshared_ptr<[01;32m[Krclcpp::Node[m[K>[m[K’
+[10.810s]    49 | spin([01;36m[Krclcpp::Node::SharedPtr node_ptr[m[K);
+[10.810s]       |      [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[10.936s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_client_01.cpp:9:5:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K)[m[K’ token
+[10.937s]     9 |     [01;31m[K)[m[K
+[10.938s]       |     [01;31m[K^[m[K
+[10.938s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_client_01.cpp:[m[K In constructor ‘[01m[KServiceClient01::ServiceClient01(std::string)[m[K’:
+[10.939s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_client_01.cpp:7:52:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K([m[K’ token
+[10.939s]     7 |     ServiceClient01(std::string name) : Node(name) [01;31m[K([m[K
+[10.939s]       |                                                    [01;31m[K^[m[K
+[10.941s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_client_01.cpp:[m[K At global scope:
+[10.943s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_client_01.cpp:12:5:[m[K [01;35m[Kwarning: [m[Ksecond argument of ‘[01m[Kint main(int, int**)[m[K’ should be ‘[01m[Kchar **[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmain-Wmain]8;;[m[K]
+[10.944s]    12 | int [01;35m[Kmain[m[K(int argc, int** argv) {
+[10.944s]       |     [01;35m[K^~~~[m[K
+[10.944s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_client_01.cpp:[m[K In function ‘[01m[Kint main(int, int**)[m[K’:
+[10.944s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_client_01.cpp:13:24:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kint**[m[K’ to ‘[01m[Kconst char* const*[m[K’
+[10.944s]    13 |     rclcpp::init(argc, [01;31m[Kargv[m[K);
+[10.944s]       |                        [01;31m[K^~~~[m[K
+[10.944s]       |                        [01;31m[K|[m[K
+[10.944s]       |                        [01;31m[Kint**[m[K
+[10.944s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:25[m[K,
+[10.944s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[10.944s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[10.944s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[10.944s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[10.944s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[10.944s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[10.944s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[10.945s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[10.945s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[10.945s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[10.945s]                  from [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_client_01.cpp:1[m[K:
+[10.945s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/utilities.hpp:77:24:[m[K [01;36m[Knote: [m[K  initializing argument 2 of ‘[01m[Kvoid rclcpp::init(int, const char* const*, const rclcpp::InitOptions&, rclcpp::SignalHandlerOptions)[m[K’
+[10.945s]    77 |   [01;36m[Kchar const * const * argv[m[K,
+[10.945s]       |   [01;36m[K~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[11.261s] In file included from [01m[K/usr/include/c++/11/bits/shared_ptr_base.h:60[m[K,
+[11.263s]                  from [01m[K/usr/include/c++/11/bits/shared_ptr.h:53[m[K,
+[11.263s]                  from [01m[K/usr/include/c++/11/memory:77[m[K,
+[11.263s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+[11.263s]                  from [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_server_01.cpp:1[m[K:
+[11.263s] /usr/include/c++/11/ext/aligned_buffer.h: In instantiation of ‘[01m[Kstruct __gnu_cxx::__aligned_buffer<ServiceServer01>[m[K’:
+[11.264s] [01m[K/usr/include/c++/11/bits/shared_ptr_base.h:506:35:[m[K   required from ‘[01m[Kclass std::_Sp_counted_ptr_inplace<ServiceServer01, std::allocator<ServiceServer01>, __gnu_cxx::_S_atomic>::_Impl[m[K’
+[11.264s] [01m[K/usr/include/c++/11/bits/shared_ptr_base.h:567:13:[m[K   required from ‘[01m[Kclass std::_Sp_counted_ptr_inplace<ServiceServer01, std::allocator<ServiceServer01>, __gnu_cxx::_S_atomic>[m[K’
+[11.264s] [01m[K/usr/include/c++/11/bits/shared_ptr_base.h:647:43:[m[K   required from ‘[01m[Kstd::__shared_count<_Lp>::__shared_count(_Tp*&, std::_Sp_alloc_shared_tag<_Alloc>, _Args&& ...) [with _Tp = ServiceServer01; _Alloc = std::allocator<ServiceServer01>; _Args = {const char (&)[18]}; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K’
+[11.264s] [01m[K/usr/include/c++/11/bits/shared_ptr_base.h:1342:14:[m[K   required from ‘[01m[Kstd::__shared_ptr<_Tp, _Lp>::__shared_ptr(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) [with _Alloc = std::allocator<ServiceServer01>; _Args = {const char (&)[18]}; _Tp = ServiceServer01; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K’
+[11.264s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:409:59:[m[K   required from ‘[01m[Kstd::shared_ptr<_Tp>::shared_ptr(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) [with _Alloc = std::allocator<ServiceServer01>; _Args = {const char (&)[18]}; _Tp = ServiceServer01][m[K’
+[11.265s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:862:14:[m[K   required from ‘[01m[Kstd::shared_ptr<_Tp> std::allocate_shared(const _Alloc&, _Args&& ...) [with _Tp = ServiceServer01; _Alloc = std::allocator<ServiceServer01>; _Args = {const char (&)[18]}][m[K’
+[11.265s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:878:39:[m[K   required from ‘[01m[Kstd::shared_ptr<_Tp> std::make_shared(_Args&& ...) [with _Tp = ServiceServer01; _Args = {const char (&)[18]}][m[K’
+[11.265s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_server_01.cpp:17:50:[m[K   required from here
+[11.265s] [01m[K/usr/include/c++/11/ext/aligned_buffer.h:91:28:[m[K [01;31m[Kerror: [m[Kinvalid application of ‘[01m[Ksizeof[m[K’ to incomplete type ‘[01m[KServiceServer01[m[K’
+[11.265s]    91 |     : std::aligned_storage<[01;31m[Ksizeof(_Tp)[m[K, __alignof__(_Tp)>
+[11.265s]       |                            [01;31m[K^~~~~~~~~~~[m[K
+[11.265s] [01m[K/usr/include/c++/11/ext/aligned_buffer.h:91:28:[m[K [01;31m[Kerror: [m[Kinvalid application of ‘[01m[Ksizeof[m[K’ to incomplete type ‘[01m[KServiceServer01[m[K’
+[11.460s] gmake[2]: *** [CMakeFiles/service_server_01.dir/build.make:76：CMakeFiles/service_server_01.dir/src/service_server_01.cpp.o] 错误 1
+[11.460s] gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/service_server_01.dir/all] 错误 2
+[11.460s] gmake[1]: *** 正在等待未完成的任务....
+[11.679s] gmake[2]: *** [CMakeFiles/service_client_01.dir/build.make:76：CMakeFiles/service_client_01.dir/src/service_client_01.cpp.o] 错误 1
+[11.680s] gmake[1]: *** [CMakeFiles/Makefile2:139：CMakeFiles/service_client_01.dir/all] 错误 2
+[11.680s] gmake: *** [Makefile:146：all] 错误 2
+[11.711s] Invoked command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp -- -j4 -l4

@@ -1,0 +1,5 @@
+  File "/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclpy/lib/python3.10/site-packages/example_topic_rclpy/topic_subscribe_02.py", line 18
+    self.get_logger().info(f'received [{msg.data}] command, publish speed {speed}'}
+                                                                                  ^
+SyntaxError: closing parenthesis '}' does not match opening parenthesis '('
+

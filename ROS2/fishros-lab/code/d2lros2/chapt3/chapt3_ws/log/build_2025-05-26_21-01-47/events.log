@@ -1,0 +1,125 @@
+[0.000000] (-) TimerEvent: {}
+[0.002067] (example_topic_rclcpp) JobQueued: {'identifier': 'example_topic_rclcpp', 'dependencies': OrderedDict()}
+[0.002200] (example_topic_rclcpp) JobStarted: {'identifier': 'example_topic_rclcpp'}
+[0.015184] (example_topic_rclcpp) JobProgress: {'identifier': 'example_topic_rclcpp', 'progress': 'cmake'}
+[0.018041] (example_topic_rclcpp) JobProgress: {'identifier': 'example_topic_rclcpp', 'progress': 'build'}
+[0.018134] (example_topic_rclcpp) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp', '--', '-j4', '-l4'], 'cwd': '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'ros2'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ros2/d2lros2/chapt3'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1047'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install:/home/ros2/ros2/d2lros2/chapt2_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ros2'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ROS2:@/tmp/.ICE-unix/1015,unix/ROS2:/tmp/.ICE-unix/1015'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/45af5126_a9ec_4b48_882e_6b1edb15fe33'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.F62862'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.231'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp:/home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py:/home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_cpp:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp:/home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_cpp:/home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py:/opt/ros/humble')]), 'shell': False}
+[0.086650] (example_topic_rclcpp) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target topic_subscribe_01\x1b[0m\n'}
+[0.100586] (-) TimerEvent: {}
+[0.108230] (example_topic_rclcpp) StdoutLine: {'line': b'[ 50%] Built target topic_publisher_01\n'}
+[0.114403] (example_topic_rclcpp) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/topic_subscribe_01.dir/src/topic_subscribe_01.cpp.o\x1b[0m\n'}
+[0.211073] (-) TimerEvent: {}
+[0.312794] (-) TimerEvent: {}
+[0.413970] (-) TimerEvent: {}
+[0.515638] (-) TimerEvent: {}
+[0.616868] (-) TimerEvent: {}
+[0.718154] (-) TimerEvent: {}
+[0.819359] (-) TimerEvent: {}
+[0.920647] (-) TimerEvent: {}
+[1.022187] (-) TimerEvent: {}
+[1.123196] (-) TimerEvent: {}
+[1.226552] (-) TimerEvent: {}
+[1.328997] (-) TimerEvent: {}
+[1.429912] (-) TimerEvent: {}
+[1.531034] (-) TimerEvent: {}
+[1.640005] (-) TimerEvent: {}
+[1.836183] (-) TimerEvent: {}
+[1.936700] (-) TimerEvent: {}
+[2.037689] (-) TimerEvent: {}
+[2.139238] (-) TimerEvent: {}
+[2.239729] (-) TimerEvent: {}
+[2.373709] (-) TimerEvent: {}
+[2.501772] (-) TimerEvent: {}
+[2.608585] (-) TimerEvent: {}
+[2.713744] (-) TimerEvent: {}
+[2.846450] (-) TimerEvent: {}
+[3.028081] (-) TimerEvent: {}
+[3.139552] (-) TimerEvent: {}
+[3.243620] (-) TimerEvent: {}
+[3.346933] (-) TimerEvent: {}
+[3.480401] (-) TimerEvent: {}
+[3.581970] (-) TimerEvent: {}
+[3.685389] (-) TimerEvent: {}
+[3.788096] (-) TimerEvent: {}
+[3.900508] (-) TimerEvent: {}
+[4.002716] (-) TimerEvent: {}
+[4.106874] (-) TimerEvent: {}
+[4.226576] (-) TimerEvent: {}
+[4.336385] (-) TimerEvent: {}
+[4.437020] (-) TimerEvent: {}
+[4.538785] (-) TimerEvent: {}
+[4.673929] (-) TimerEvent: {}
+[4.778407] (-) TimerEvent: {}
+[4.910543] (-) TimerEvent: {}
+[5.069685] (-) TimerEvent: {}
+[5.208655] (-) TimerEvent: {}
+[5.318311] (-) TimerEvent: {}
+[5.458409] (-) TimerEvent: {}
+[5.577259] (-) TimerEvent: {}
+[5.679288] (-) TimerEvent: {}
+[5.849832] (-) TimerEvent: {}
+[5.968966] (-) TimerEvent: {}
+[6.094889] (-) TimerEvent: {}
+[6.200966] (-) TimerEvent: {}
+[6.303203] (-) TimerEvent: {}
+[6.411759] (-) TimerEvent: {}
+[6.517678] (-) TimerEvent: {}
+[6.653240] (-) TimerEvent: {}
+[6.756526] (-) TimerEvent: {}
+[6.857474] (-) TimerEvent: {}
+[6.979611] (-) TimerEvent: {}
+[7.112002] (-) TimerEvent: {}
+[7.212721] (-) TimerEvent: {}
+[7.360787] (-) TimerEvent: {}
+[7.489587] (-) TimerEvent: {}
+[7.615811] (-) TimerEvent: {}
+[7.721041] (-) TimerEvent: {}
+[7.849214] (-) TimerEvent: {}
+[7.956439] (-) TimerEvent: {}
+[8.059635] (-) TimerEvent: {}
+[8.195132] (-) TimerEvent: {}
+[8.305912] (-) TimerEvent: {}
+[8.420659] (-) TimerEvent: {}
+[8.526970] (-) TimerEvent: {}
+[8.650017] (-) TimerEvent: {}
+[8.769065] (-) TimerEvent: {}
+[8.891201] (-) TimerEvent: {}
+[8.997763] (-) TimerEvent: {}
+[9.098347] (-) TimerEvent: {}
+[9.199426] (-) TimerEvent: {}
+[9.301542] (-) TimerEvent: {}
+[9.411994] (-) TimerEvent: {}
+[9.512797] (-) TimerEvent: {}
+[9.659345] (-) TimerEvent: {}
+[9.681733] (example_topic_rclcpp) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable topic_subscribe_01\x1b[0m\n'}
+[9.761937] (-) TimerEvent: {}
+[9.863399] (-) TimerEvent: {}
+[9.964818] (-) TimerEvent: {}
+[10.065386] (-) TimerEvent: {}
+[10.087402] (example_topic_rclcpp) StdoutLine: {'line': b'[100%] Built target topic_subscribe_01\n'}
+[10.117532] (example_topic_rclcpp) CommandEnded: {'returncode': 0}
+[10.118870] (example_topic_rclcpp) JobProgress: {'identifier': 'example_topic_rclcpp', 'progress': 'install'}
+[10.128199] (example_topic_rclcpp) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp'], 'cwd': '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'ros2'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ros2/d2lros2/chapt3'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1047'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install:/home/ros2/ros2/d2lros2/chapt2_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ros2'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ROS2:@/tmp/.ICE-unix/1015,unix/ROS2:/tmp/.ICE-unix/1015'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/45af5126_a9ec_4b48_882e_6b1edb15fe33'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.F62862'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.231'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp:/home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py:/home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_cpp:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp:/home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_cpp:/home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py:/opt/ros/humble')]), 'shell': False}
+[10.140917] (example_topic_rclcpp) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[10.141073] (example_topic_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/ament_index/resource_index/package_run_dependencies/example_topic_rclcpp\n'}
+[10.141135] (example_topic_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/ament_index/resource_index/parent_prefix_path/example_topic_rclcpp\n'}
+[10.141186] (example_topic_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/environment/ament_prefix_path.sh\n'}
+[10.141236] (example_topic_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/environment/ament_prefix_path.dsv\n'}
+[10.141283] (example_topic_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/environment/path.sh\n'}
+[10.141330] (example_topic_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/environment/path.dsv\n'}
+[10.141376] (example_topic_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/local_setup.bash\n'}
+[10.141442] (example_topic_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/local_setup.sh\n'}
+[10.141523] (example_topic_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/local_setup.zsh\n'}
+[10.141569] (example_topic_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/local_setup.dsv\n'}
+[10.141615] (example_topic_rclcpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/package.dsv\n'}
+[10.141661] (example_topic_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/ament_index/resource_index/packages/example_topic_rclcpp\n'}
+[10.141708] (example_topic_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/cmake/example_topic_rclcppConfig.cmake\n'}
+[10.141754] (example_topic_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/cmake/example_topic_rclcppConfig-version.cmake\n'}
+[10.141803] (example_topic_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/share/example_topic_rclcpp/package.xml\n'}
+[10.141849] (example_topic_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/lib/example_topic_rclcpp/topic_publisher_01\n'}
+[10.141904] (example_topic_rclcpp) StdoutLine: {'line': b'-- Installing: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/lib/example_topic_rclcpp/topic_subscribe_01\n'}
+[10.143021] (example_topic_rclcpp) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp/lib/example_topic_rclcpp/topic_subscribe_01" to ""\n'}
+[10.145959] (example_topic_rclcpp) CommandEnded: {'returncode': 0}
+[10.165802] (-) TimerEvent: {}
+[10.170077] (example_topic_rclcpp) JobEnded: {'identifier': 'example_topic_rclcpp', 'rc': 0}
+[10.170462] (-) EventReactorShutdown: {}

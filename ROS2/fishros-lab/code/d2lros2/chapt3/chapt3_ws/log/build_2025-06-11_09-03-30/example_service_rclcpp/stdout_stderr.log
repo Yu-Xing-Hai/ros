@@ -1,0 +1,14 @@
+[35m[1mConsolidate compiler generated dependencies of target service_server_01[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/service_client_01.dir/src/service_client_01.cpp.o[0m
+[ 75%] Built target service_server_01
+[01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_client_01.cpp:[m[K In constructor ‘[01m[KServiceClient01::ServiceClient01(std::string)[m[K’:
+[01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_client_01.cpp:25:41:[m[K [01;31m[Kerror: [m[Ka function-definition is not allowed here before ‘[01m[K{[m[K’ token
+   25 |         void send_request(int a, int b) [01;31m[K{[m[K
+      |                                         [01;31m[K^[m[K
+[01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_client_01.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_client_01.cpp:53:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing element_type = class ServiceClient01[m[K’ {aka ‘[01m[Kclass ServiceClient01[m[K’} has no member named ‘[01m[Ksend_request[m[K’
+   53 |     node->[01;31m[Ksend_request[m[K(5, 6);
+      |           [01;31m[K^~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/service_client_01.dir/build.make:76：CMakeFiles/service_client_01.dir/src/service_client_01.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:139：CMakeFiles/service_client_01.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

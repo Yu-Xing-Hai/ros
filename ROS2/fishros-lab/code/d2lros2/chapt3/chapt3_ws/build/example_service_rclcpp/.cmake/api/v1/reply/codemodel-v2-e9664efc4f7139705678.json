@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-1bebfc373c603e2277cf.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "example_service_rclcpp",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "example_service_rclcpp_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-example_service_rclcpp_uninstall-8a98bb8a049a13391d12.json",
+					"name" : "example_service_rclcpp_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "service_client_01::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-service_client_01-82138de717b812a25e57.json",
+					"name" : "service_client_01",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "service_server_01::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-service_server_01-cb0bdac63dd90b37b745.json",
+					"name" : "service_server_01",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-a38e91c5a894ab4ab796.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp",
+		"source" : "/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

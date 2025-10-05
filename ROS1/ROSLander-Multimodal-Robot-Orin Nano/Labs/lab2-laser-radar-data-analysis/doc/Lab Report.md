@@ -1,0 +1,64 @@
+# Purpose
+- Learning how to get laser radar's data by using RPLIDAR sensor node
+- Learning how to use .launch file to configure parameters between different nodes
+- Learning how to publish stable coordinate by using static_transform_publisher node in tf lib
+- Learning how to use visualization tool(rviz) to display laser radar's data
+# Principle
+- laser radar's working principle
+	- RPLIDAR 是一种基于激光扫描的传感器，利用旋转激光发射器发射激光束并测量其与物体表面的反射时间，从而计算出到物体的距离。
+	- 通过不断旋转激光束并记录多个方向上的距离数据，RPLIDAR 能够生成一个完整的二维激光扫描图（即激光雷达的扫描数据）。
+	- 该数据通常用于地图构建、环境感知和障碍物检测
+- ROS integrate laser radar
+	- 在 ROS 环境下，RPLIDAR 通过 rplidar_ros 包提供的节点来发布激光雷达数据。该节点通过配置串口、波特率和帧 ID 等参数，读取激光雷达传感器的数据，并将其发布为一个 ROS 话题（默认为 scan 话题）。
+	- 该话题的数据可以供其他 ROS 节点使用，例如地图构建、路径规划和环境感知等
+- TF coordinate transfer principle
+	- 在机器人操作中，常常需要将传感器数据（如激光雷达数据）转换到机器人的全局坐标系中。
+	- ROS 的 tf 库提供了一个坐标变换框架，能够跟踪各个坐标系之间的关系。在本实验中，**static_transform_publisher 节点被用来发布激光雷达坐标系（lidar_frame）和机器人基座坐标系（base_link）之间的静态变换**。该变换通常包括位移（例如激光雷达相对于机器人基座的位置）和旋转（例如激光雷达的朝向）
+- Laser radar's data visualization
+	- 在 ROS 中，rviz 是一个用于可视化机器人传感器数据、状态和环境的工具。通过将激光雷达的扫描数据可视化，我们能够实时查看雷达扫描的数据如何反映周围环境的结构，帮助调试和分析激光雷达传感器的工作情况。
+	- **rviz 通过订阅激光雷达的 scan 话题并将数据以点云或激光束的形式展示**，我们可以通过旋转、平移和缩放视图来观察数据
+- parameters and topics mapping principle
+	- 通过在.launch 文件中使用< param >和< arg >标签，我们可以动态配置节点的参数，控制激光雷达的数据输出和相关设置。特别是通过< remap >标签，ROS 允许我们重映射激光雷达的输出话题名称，从而根据不同的实验需求调整数据的传输通道。
+	- 这种灵活性使得 ROS 能够适应不同硬件和系统配置，提高系统的可扩展性和可配置性
+
+# Experiment steps
+- step one
+	- 查看ROS中激光雷达标准的消息格式
+	- `rosmsg show sensor_msgs/LaserScan`
+	- 标准消息格式如下![[Pasted image 20250607152454.png]]
+	- header
+		- seq
+			- 序列号，用于标识消息的顺序，每个新的消息发布时，序列号会递增
+		- stamp
+			- 时间戳，表示消息产生的时间
+		- Frame_id
+			- 坐标系ID，表示该消息所属的坐标系或参考系，本实验为lidar_frame
+		- angle_min
+			- 扫描角度的最小值，以弧度为单位
+		- angle_max
+			- 扫描角度是最大值，等于2Π，表示激光雷达完成了一整周的扫描
+		- angle_increment
+			- 扫描角度的增量，表示每次测量之间的角度差
+		- time_increment
+			- 时间增量，表示连续两次测量之间的时间差
+		- scan_time
+			- 扫描总时间，完成一次完整扫描所需的总时间
+		- range_min/max
+			- 能够测量的最小/大距离
+		- ranges
+			- 数组，包含了激光雷达在每次测量中的距离读数
+		- intensity
+			- 数组，通常包含与 ranges 数组中每个距离读数相对应的强度值
+- step two
+	- 更新命令行终端的环境，启动激光雷达可视化软件
+		- `source ~/experment_ws/devel//setup.zsh`
+		- `roslaunch lidar_driver ld_lidar.launch view:=true`
+			- view：用于是否显示激光雷达数据
+- step three
+	- 程序加载成功后，开启rviz工具
+	- 将当前Fixed Frame选择为base_link
+	- 电计左下角Add，接着选择By topic，选中LaserScan之后点击OK
+	- 可通过鼠标的左键旋转角度，鼠标的滚轮放大和缩小激光雷达的视野
+# Experiment results
+- rviz running successfully![[Pasted image 20250607154046.png]]
+# Problems

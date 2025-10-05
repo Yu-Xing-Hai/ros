@@ -1,0 +1,28 @@
+[0.038s] Invoking command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclpy:/opt/ros/humble /usr/bin/cmake --build /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp -- -j4 -l4
+[0.104s] [35m[1mConsolidate compiler generated dependencies of target service_server_01[0m
+[0.127s] [ 50%] Built target service_client_01
+[0.152s] [ 75%] [32mBuilding CXX object CMakeFiles/service_server_01.dir/src/service_server_01.cpp.o[0m
+[3.455s] [100%] [32m[1mLinking CXX executable service_server_01[0m
+[3.626s] [100%] Built target service_server_01
+[3.659s] Invoked command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclpy:/opt/ros/humble /usr/bin/cmake --build /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp -- -j4 -l4
+[3.671s] Invoking command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclpy:/opt/ros/humble /usr/bin/cmake --install /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp
+[3.683s] -- Install configuration: ""
+[3.683s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp/share/ament_index/resource_index/package_run_dependencies/example_service_rclcpp
+[3.683s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp/share/ament_index/resource_index/parent_prefix_path/example_service_rclcpp
+[3.683s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp/share/example_service_rclcpp/environment/ament_prefix_path.sh
+[3.683s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp/share/example_service_rclcpp/environment/ament_prefix_path.dsv
+[3.683s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp/share/example_service_rclcpp/environment/path.sh
+[3.684s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp/share/example_service_rclcpp/environment/path.dsv
+[3.684s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp/share/example_service_rclcpp/local_setup.bash
+[3.684s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp/share/example_service_rclcpp/local_setup.sh
+[3.684s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp/share/example_service_rclcpp/local_setup.zsh
+[3.684s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp/share/example_service_rclcpp/local_setup.dsv
+[3.684s] -- Installing: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp/share/example_service_rclcpp/package.dsv
+[3.685s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp/share/ament_index/resource_index/packages/example_service_rclcpp
+[3.686s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp/share/example_service_rclcpp/cmake/example_service_rclcppConfig.cmake
+[3.686s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp/share/example_service_rclcpp/cmake/example_service_rclcppConfig-version.cmake
+[3.686s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp/share/example_service_rclcpp/package.xml
+[3.686s] -- Up-to-date: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp/lib/example_service_rclcpp/service_client_01
+[3.686s] -- Installing: /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp/lib/example_service_rclcpp/service_server_01
+[3.686s] -- Set runtime path of "/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclcpp/lib/example_service_rclcpp/service_server_01" to ""
+[3.693s] Invoked command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclpy:/opt/ros/humble /usr/bin/cmake --install /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp

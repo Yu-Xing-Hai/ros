@@ -1,0 +1,34 @@
+[0.873s] Invoking command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_topic_rclpy': PYTHONPATH=/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclpy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclpy/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/example_topic_rclpy build --build-base /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclpy/build install --record /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclpy/install.log --single-version-externally-managed install_data
+[1.164s] running egg_info
+[1.164s] writing ../../build/example_topic_rclpy/example_topic_rclpy.egg-info/PKG-INFO
+[1.164s] writing dependency_links to ../../build/example_topic_rclpy/example_topic_rclpy.egg-info/dependency_links.txt
+[1.165s] writing entry points to ../../build/example_topic_rclpy/example_topic_rclpy.egg-info/entry_points.txt
+[1.165s] writing requirements to ../../build/example_topic_rclpy/example_topic_rclpy.egg-info/requires.txt
+[1.165s] writing top-level names to ../../build/example_topic_rclpy/example_topic_rclpy.egg-info/top_level.txt
+[1.165s] reading manifest file '../../build/example_topic_rclpy/example_topic_rclpy.egg-info/SOURCES.txt'
+[1.165s] writing manifest file '../../build/example_topic_rclpy/example_topic_rclpy.egg-info/SOURCES.txt'
+[1.165s] running build
+[1.165s] running build_py
+[1.166s] running install
+[1.166s] running install_lib
+[1.167s] byte-compiling /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclpy/lib/python3.10/site-packages/example_topic_rclpy/topic_publisher_02.py to topic_publisher_02.cpython-310.pyc
+[1.168s]   File "/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclpy/lib/python3.10/site-packages/example_topic_rclpy/topic_publisher_02.py", line 19
+[1.168s]     self.get_logger().info(f'Have published command: {msg.data}'}
+[1.168s]                                                                 ^
+[1.168s] SyntaxError: closing parenthesis '}' does not match opening parenthesis '('
+[1.168s] 
+[1.168s]   File "/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclpy/lib/python3.10/site-packages/example_topic_rclpy/topic_subscribe_02.py", line 18
+[1.168s]     self.get_logger().info(f'received [{msg.data}] command, publish speed {speed}'}
+[1.168s]                                                                                   ^
+[1.168s] SyntaxError: closing parenthesis '}' does not match opening parenthesis '('
+[1.168s] 
+[1.169s] byte-compiling /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclpy/lib/python3.10/site-packages/example_topic_rclpy/topic_subscribe_02.py to topic_subscribe_02.cpython-310.pyc
+[1.169s] running install_data
+[1.169s] running install_egg_info
+[1.173s] removing '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclpy/lib/python3.10/site-packages/example_topic_rclpy-0.0.0-py3.10.egg-info' (and everything under it)
+[1.173s] Copying ../../build/example_topic_rclpy/example_topic_rclpy.egg-info to /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclpy/lib/python3.10/site-packages/example_topic_rclpy-0.0.0-py3.10.egg-info
+[1.175s] running install_scripts
+[1.213s] Installing topic_publisher_02 script to /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclpy/lib/example_topic_rclpy
+[1.214s] Installing topic_subscribe_02 script to /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclpy/lib/example_topic_rclpy
+[1.215s] writing list of installed files to '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclpy/install.log'
+[1.253s] Invoked command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_topic_rclpy' returned '0': PYTHONPATH=/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclpy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_topic_rclpy/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/example_topic_rclpy build --build-base /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclpy/build install --record /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_topic_rclpy/install.log --single-version-externally-managed install_data

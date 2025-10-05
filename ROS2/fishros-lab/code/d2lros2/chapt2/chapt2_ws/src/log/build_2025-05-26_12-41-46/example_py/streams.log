@@ -1,0 +1,41 @@
+[0.870s] Invoking command in '/home/ros2/ros2/d2lros2/chapt2_ws/src/example_py': PYTHONPATH=/home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/example_py build --build-base /home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_py/build install --record /home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_py/install.log --single-version-externally-managed install_data
+[1.096s] running egg_info
+[1.096s] creating ../build/example_py/example_py.egg-info
+[1.096s] writing ../build/example_py/example_py.egg-info/PKG-INFO
+[1.096s] writing dependency_links to ../build/example_py/example_py.egg-info/dependency_links.txt
+[1.096s] writing entry points to ../build/example_py/example_py.egg-info/entry_points.txt
+[1.096s] writing requirements to ../build/example_py/example_py.egg-info/requires.txt
+[1.096s] writing top-level names to ../build/example_py/example_py.egg-info/top_level.txt
+[1.096s] writing manifest file '../build/example_py/example_py.egg-info/SOURCES.txt'
+[1.097s] reading manifest file '../build/example_py/example_py.egg-info/SOURCES.txt'
+[1.097s] writing manifest file '../build/example_py/example_py.egg-info/SOURCES.txt'
+[1.097s] running build
+[1.097s] running build_py
+[1.097s] creating /home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_py/build
+[1.097s] creating /home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_py/build/lib
+[1.097s] creating /home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_py/build/lib/example_py
+[1.097s] copying example_py/node_02.py -> /home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_py/build/lib/example_py
+[1.101s] copying example_py/node04.py -> /home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_py/build/lib/example_py
+[1.101s] copying example_py/__init__.py -> /home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_py/build/lib/example_py
+[1.101s] running install
+[1.101s] running install_lib
+[1.101s] creating /home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/lib/python3.10/site-packages/example_py
+[1.101s] copying /home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_py/build/lib/example_py/node_02.py -> /home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/lib/python3.10/site-packages/example_py
+[1.102s] copying /home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_py/build/lib/example_py/node04.py -> /home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/lib/python3.10/site-packages/example_py
+[1.102s] copying /home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_py/build/lib/example_py/__init__.py -> /home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/lib/python3.10/site-packages/example_py
+[1.102s] byte-compiling /home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/lib/python3.10/site-packages/example_py/node_02.py to node_02.cpython-310.pyc
+[1.102s] byte-compiling /home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/lib/python3.10/site-packages/example_py/node04.py to node04.cpython-310.pyc
+[1.102s] byte-compiling /home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/lib/python3.10/site-packages/example_py/__init__.py to __init__.cpython-310.pyc
+[1.102s] running install_data
+[1.102s] creating /home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/share/ament_index
+[1.102s] creating /home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/share/ament_index/resource_index
+[1.102s] creating /home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/share/ament_index/resource_index/packages
+[1.102s] copying resource/example_py -> /home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/share/ament_index/resource_index/packages
+[1.102s] copying package.xml -> /home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/share/example_py
+[1.102s] running install_egg_info
+[1.106s] Copying ../build/example_py/example_py.egg-info to /home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/lib/python3.10/site-packages/example_py-0.0.0-py3.10.egg-info
+[1.106s] running install_scripts
+[1.126s] Installing node_02 script to /home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/lib/example_py
+[1.126s] Installing node_04 script to /home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/lib/example_py
+[1.126s] writing list of installed files to '/home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_py/install.log'
+[1.155s] Invoked command in '/home/ros2/ros2/d2lros2/chapt2_ws/src/example_py' returned '0': PYTHONPATH=/home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ros2/ros2/d2lros2/chapt2_ws/src/install/example_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/example_py build --build-base /home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_py/build install --record /home/ros2/ros2/d2lros2/chapt2_ws/src/build/example_py/install.log --single-version-externally-managed install_data

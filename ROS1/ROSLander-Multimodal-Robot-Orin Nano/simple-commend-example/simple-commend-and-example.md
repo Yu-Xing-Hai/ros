@@ -1,0 +1,100 @@
+# Zero、simple command
+- relate with node
+	- rosnode list
+		- 功能
+			- 列出当前正在运行的所有ROS节点
+		- 使用场景
+			- 调试多节点系统，快速确定各个节点是否正常启动
+	- rosnode info <node_name>
+		- 功能
+			- 显示指定节点的详细信息
+		- 使用场景
+			- 了解节点的功能及通信情况，排查节点通信问题
+	- rosnode kill <node_name>
+		- 功能
+			- 终止指定的节点
+		- 使用场景
+			- 当某个节点出现异常或需要重启时，可以使用该命令快速停止节点运行
+- relate with topics
+	- rostopic list
+		- 功能
+			- 列出当前系统中所有活跃的话题名称
+		- 使用场景
+			- 快速查看系统中有哪些数据在传输及各节点间的通信关系
+	- rostopic echo <topic_name>
+		- 功能
+			- 实时打印指定话题上发布的消息内容
+		- 使用场景
+			- 用于查看传感器数据，以验证传感器是否正常工作和数据是否正确
+	- rostopic pub <topic_name> <message_tpye> <message_value>
+		- 功能
+			- 向指定话题发布消息
+		- 使用场景
+			- 手动发送控制命令或模拟传感器数据
+			- 在测试节点对特定消息的响应时经常使用
+	- rosservice list
+		- 功能
+			- 列出当前系统中所有可用的服务名称
+		- 使用场景
+			- 了解系统提供了哪些服务供其他节点调用
+	- rosservice call <service_name> <request_value>
+		- 功能
+			- 调用指定的服务并传入请求参数
+		- 使用场景
+			- 获取系统信息或执行特定的操作
+			- 比如获取实验平台的当前位置，设置实验平台的运动速度等
+	- rosservice info <service_name>
+		- 功能
+			- 显示指定服务的详细信息
+		- 使用场景
+			- 了解服务的功能和使用方法
+- relate with parameters
+	- rosparam list
+	- rosparam get <param_name>
+		- 功能
+			- 获取指定参数的值
+	- rosparam set <param_name> <param_value>
+		- 功能
+			- 动态修改系统参数，无需重新编译代码，便于在运行时调整系统行为
+- relate with message
+	- rosmsg list
+	- rosmsg show <message_type>
+		- 功能
+			- 显示指定消息类型的详细结构
+- relate with package
+	- rospack list
+	- rospack find <package_name>
+		- 功能
+			- 查找指定ROS包的安装路径
+	- rospack install <package_name>
+		- 功能
+			- 安装指定ROS包机器所有依赖项
+- relate with log
+	- rosbag record <topic_name1> <topic_name2>
+		- 功能
+			- 记录**指定话题上发布的消息**到一个ROS包文件中
+		- 使用场景
+			- 可用于保存实验数据或故障场景的数据，便于后续回放和分析
+	- rosbag play <bag_file_name>
+		- 功能
+			- 回放之前记录的ROS包文件中的消息，可在相同或相似的环境下重现实验过程
+		- 使用场景
+			- 用于测试和验证算法的稳定性和可靠性
+# First、Using turtlesim
+- 1. Close the default service which is started by system.
+	- `sudo systemctl stop start_app_node.service`
+- 2. Launch ROS master
+	- `roscore`
+- 3. Open an new CTL and run the turtlesim simulation, start the turtlesim's control node
+	- `rosrun turtlesim turtlesim_node`
+- 4. Open an new CTL and start turtlesim's keyboard control command node
+	- `rosrun turtlesim turtle_teleop_key`
+	- **! Pay attention !**
+		- we must make sure that our course is focusing the control window
+- 5. Check the node graph
+	- `rqt_graph`
+- 6. Check current running node
+	- `rosnode list`
+		- ![[Pasted image 20250603182748.png]]
+		- rosout
+			- ROS master node

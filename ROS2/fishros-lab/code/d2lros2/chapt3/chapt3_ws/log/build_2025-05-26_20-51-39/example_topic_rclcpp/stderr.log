@@ -1,0 +1,14 @@
+[01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:7:5:[m[K [01;31m[Kerror: [m[Ktwo or more data types in declaration of ‘[01m[Kcommand_callback[m[K’
+    7 |     [01;31m[Krclcpp[m[K::Subscription<std_msgs::msg::String>::SharedPtr
+      |     [01;31m[K^~~~~~[m[K
+[01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:[m[K In constructor ‘[01m[KTopicSubscribe01::TopicSubscribe01(std::string)[m[K’:
+[01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:23:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcommand_subscribe_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcount_subscribers[m[K’?
+   23 |         [01;31m[Kcommand_subscribe_[m[K = this->create_subscription<std_msgs::msg::String>(\
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+      |         [32m[Kcount_subscribers[m[K
+[01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:24:57:[m[K [01;31m[Kerror: [m[K‘[01m[Kcommand_callback[m[K’ is not a member of ‘[01m[KTopicSubscribe01[m[K’
+   24 |             "command", 10, std::bind(&TopicSubscribe01::[01;31m[Kcommand_callback[m[K, this, std::placeholders::_1)\
+      |                                                         [01;31m[K^~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/topic_subscribe_01.dir/build.make:76：CMakeFiles/topic_subscribe_01.dir/src/topic_subscribe_01.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/topic_subscribe_01.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

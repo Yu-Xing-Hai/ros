@@ -1,0 +1,16 @@
+[0.053s] Invoking command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp -- -j4 -l4
+[0.478s] [35m[1mConsolidate compiler generated dependencies of target service_server_01[0m
+[0.679s] [ 25%] [32mBuilding CXX object CMakeFiles/service_client_01.dir/src/service_client_01.cpp.o[0m
+[0.681s] [ 75%] Built target service_server_01
+[9.525s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_client_01.cpp:[m[K In constructor ‘[01m[KServiceClient01::ServiceClient01(std::string)[m[K’:
+[9.525s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_client_01.cpp:25:41:[m[K [01;31m[Kerror: [m[Ka function-definition is not allowed here before ‘[01m[K{[m[K’ token
+[9.525s]    25 |         void send_request(int a, int b) [01;31m[K{[m[K
+[9.525s]       |                                         [01;31m[K^[m[K
+[9.531s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_client_01.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[9.531s] [01m[K/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclcpp/src/service_client_01.cpp:53:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing element_type = class ServiceClient01[m[K’ {aka ‘[01m[Kclass ServiceClient01[m[K’} has no member named ‘[01m[Ksend_request[m[K’
+[9.531s]    53 |     node->[01;31m[Ksend_request[m[K(5, 6);
+[9.531s]       |           [01;31m[K^~~~~~~~~~~~[m[K
+[10.822s] gmake[2]: *** [CMakeFiles/service_client_01.dir/build.make:76：CMakeFiles/service_client_01.dir/src/service_client_01.cpp.o] 错误 1
+[10.823s] gmake[1]: *** [CMakeFiles/Makefile2:139：CMakeFiles/service_client_01.dir/all] 错误 2
+[10.823s] gmake: *** [Makefile:146：all] 错误 2
+[10.834s] Invoked command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclcpp -- -j4 -l4

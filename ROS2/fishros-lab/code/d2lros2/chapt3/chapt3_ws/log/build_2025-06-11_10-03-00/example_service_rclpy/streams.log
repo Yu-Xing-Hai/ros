@@ -1,0 +1,28 @@
+[0.754s] Invoking command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclpy': PYTHONPATH=/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclpy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/example_service_rclpy build --build-base /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclpy/build install --record /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclpy/install.log --single-version-externally-managed install_data
+[0.956s] running egg_info
+[0.957s] writing ../../build/example_service_rclpy/example_service_rclpy.egg-info/PKG-INFO
+[0.957s] writing dependency_links to ../../build/example_service_rclpy/example_service_rclpy.egg-info/dependency_links.txt
+[0.958s] writing entry points to ../../build/example_service_rclpy/example_service_rclpy.egg-info/entry_points.txt
+[0.958s] writing requirements to ../../build/example_service_rclpy/example_service_rclpy.egg-info/requires.txt
+[0.959s] writing top-level names to ../../build/example_service_rclpy/example_service_rclpy.egg-info/top_level.txt
+[0.962s] reading manifest file '../../build/example_service_rclpy/example_service_rclpy.egg-info/SOURCES.txt'
+[0.962s] writing manifest file '../../build/example_service_rclpy/example_service_rclpy.egg-info/SOURCES.txt'
+[0.963s] running build
+[0.963s] running build_py
+[0.963s] copying example_service_rclpy/service_server_02.py -> /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclpy/build/lib/example_service_rclpy
+[0.963s] copying example_service_rclpy/service_client_02.py -> /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclpy/build/lib/example_service_rclpy
+[0.963s] running install
+[0.964s] running install_lib
+[0.965s] copying /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclpy/build/lib/example_service_rclpy/service_server_02.py -> /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/python3.10/site-packages/example_service_rclpy
+[0.970s] copying /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclpy/build/lib/example_service_rclpy/service_client_02.py -> /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/python3.10/site-packages/example_service_rclpy
+[0.970s] byte-compiling /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/python3.10/site-packages/example_service_rclpy/service_server_02.py to service_server_02.cpython-310.pyc
+[0.971s] byte-compiling /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/python3.10/site-packages/example_service_rclpy/service_client_02.py to service_client_02.cpython-310.pyc
+[0.971s] running install_data
+[0.971s] running install_egg_info
+[0.971s] removing '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/python3.10/site-packages/example_service_rclpy-0.0.0-py3.10.egg-info' (and everything under it)
+[0.974s] Copying ../../build/example_service_rclpy/example_service_rclpy.egg-info to /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/python3.10/site-packages/example_service_rclpy-0.0.0-py3.10.egg-info
+[0.974s] running install_scripts
+[1.020s] Installing service_client_02 script to /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/example_service_rclpy
+[1.021s] Installing service_server_02 script to /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/example_service_rclpy
+[1.022s] writing list of installed files to '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclpy/install.log'
+[1.049s] Invoked command in '/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/src/example_service_rclpy' returned '0': PYTHONPATH=/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclpy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ros2/ros2/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/example_service_rclpy build --build-base /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclpy/build install --record /home/ros2/ros2/d2lros2/chapt3/chapt3_ws/build/example_service_rclpy/install.log --single-version-externally-managed install_data
